@@ -56,6 +56,9 @@ export function Footer() {
             <Link href="/privacidade" className="underline hover:text-[#131316]">
               Política de Privacidade (LGPD)
             </Link>
+            <Link href="/termos" className="underline hover:text-[#131316]">
+              Termos de Serviço
+            </Link>
           </div>
         </div>
       </div>

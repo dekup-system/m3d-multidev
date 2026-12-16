@@ -8,7 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "Política de Privacidade e Conformidade LGPD | M3D Multidev",
   description:
-    "Política de Privacidade, Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD) e Termos de Confidencialidade no atendimento técnico da M3D Multidev.",
+    "Política de Privacidade e Proteção de Dados (LGPD) da M3D Multidev, incluindo o aplicativo M3D Multidev Publisher e a integração com o TikTok.",
 };
 
 export default function PrivacidadePage() {
@@ -39,8 +39,9 @@ export default function PrivacidadePage() {
           </h1>
 
           <p className="mt-3 font-mono text-xs text-[#52525B]">
-            Última atualização: Novembro de 2026 · Aplicação: Site Institucional e Canal de
-            Diagnóstico Técnico via WhatsApp Business da M3D Multidev.
+            Última atualização: Dezembro de 2026 · Aplicação: Site Institucional, Canal de
+            Diagnóstico Técnico via WhatsApp Business e aplicativo M3D Multidev Publisher
+            (integração com o TikTok) da M3D Multidev.
           </p>
 
           <div className="mt-8 space-y-8 text-sm leading-relaxed text-[#52525B]">
@@ -120,6 +121,75 @@ export default function PrivacidadePage() {
                 registro comercial diretamente pelo nosso canal oficial de atendimento
                 durante o horário comercial (Segunda a Sexta, das 08h30 às 18h00 BRT).
               </p>
+            </section>
+
+            <section>
+              <h2 className="font-sans text-lg font-bold text-[#131316]">
+                5. Aplicativo M3D Multidev Publisher — integração com o TikTok
+              </h2>
+              <p className="mt-2">
+                Esta seção descreve o tratamento de dados quando você autoriza o aplicativo{" "}
+                <strong className="text-[#131316]">M3D Multidev Publisher</strong> a publicar
+                conteúdo na sua conta do TikTok por meio da API oficial de Publicação de
+                Conteúdo do TikTok.
+              </p>
+              <ul className="mt-2 list-disc space-y-1 pl-6">
+                <li>
+                  <strong className="text-[#131316]">Dados obtidos via TikTok:</strong>{" "}
+                  identificador OpenID, nome de exibição/username, foto de perfil, escopos
+                  autorizados, token de acesso e token de atualização, além de informações
+                  fornecidas pelo TikTok necessárias para enviar o conteúdo e consultar o
+                  status da publicação.
+                </li>
+                <li>
+                  <strong className="text-[#131316]">Conteúdo enviado:</strong> vídeos,
+                  título/descrição e hashtags que você revisar e aprovar antes do envio.
+                </li>
+                <li>
+                  <strong className="text-[#131316]">Finalidade:</strong> autenticar sua conta,
+                  enviar o conteúdo que você autorizou à sua própria conta no TikTok (como
+                  rascunho na caixa de entrada ou publicação direta, conforme a opção
+                  escolhida) e consultar o status do envio. Não usamos esses dados para
+                  publicidade e não vendemos nem compartilhamos com terceiros, exceto com o
+                  próprio TikTok para executar a publicação.
+                </li>
+                <li>
+                  <strong className="text-[#131316]">Armazenamento e segurança:</strong> os
+                  tokens de acesso e atualização ficam armazenados em ambiente restrito no
+                  servidor da M3D Multidev, com acesso limitado a pessoas autorizadas, e são
+                  usados exclusivamente para a integração com o TikTok. Não acessamos nem
+                  armazenamos a senha da sua conta TikTok.
+                </li>
+                <li>
+                  <strong className="text-[#131316]">Retenção e exclusão:</strong> mantemos os
+                  tokens até que você revogue o acesso do aplicativo no TikTok (Configurações
+                  → Segurança e permissões → Apps autorizados) ou solicite a exclusão pelo
+                  e-mail indicado abaixo. Nesses casos, removemos os tokens e dados associados
+                  em até 30 dias.
+                </li>
+                <li>
+                  <strong className="text-[#131316]">Base legal e direitos (LGPD):</strong> o
+                  tratamento se baseia no seu consentimento e na execução do serviço
+                  solicitado. Você pode solicitar confirmação de tratamento, acesso, correção,
+                  portabilidade ou eliminação dos dados pelo e-mail{" "}
+                  <a
+                    href="mailto:suporte@m3dmultidev.com.br"
+                    className="font-semibold text-[#008CDD] underline"
+                  >
+                    suporte@m3dmultidev.com.br
+                  </a>
+                  .
+                </li>
+                <li>
+                  O uso do TikTok também está sujeito à Política de Privacidade e aos Termos do
+                  TikTok, disponíveis nos sites oficiais da plataforma. Consulte também os
+                  nossos{" "}
+                  <Link href="/termos" className="font-semibold text-[#008CDD] underline">
+                    Termos de Serviço
+                  </Link>
+                  .
+                </li>
+              </ul>
             </section>
           </div>
         </div>
