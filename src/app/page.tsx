@@ -58,7 +58,8 @@ export default function HomePage() {
         </p>
         <p>
           Contato direto: <a href="mailto:suporte@m3dmultidev.com.br">suporte@m3dmultidev.com.br</a> ·{" "}
-          <Link href="/privacidade">Política de Privacidade (LGPD)</Link>
+          <Link href="/privacidade">Política de Privacidade (LGPD)</Link> ·{" "}
+          <Link href="/termos">Termos de Serviço</Link>
         </p>
       </section>
     </>

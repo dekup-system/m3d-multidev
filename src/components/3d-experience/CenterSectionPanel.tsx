@@ -360,9 +360,12 @@ export function CenterSectionPanel({
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between border-t border-[#E4E4E7] pt-2.5 text-[10px] text-[#52525B]">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#E4E4E7] pt-2.5 text-[10px] text-[#52525B]">
                   <Link href="/privacidade" className="underline hover:text-[#008CDD]">
                     Ler Política de Privacidade (LGPD)
+                  </Link>
+                  <Link href="/termos" className="underline hover:text-[#008CDD]">
+                    Termos de Serviço
                   </Link>
                   <span>STATUS: COMPLIANT</span>
                 </div>
