@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Clock } from "lucide-react";
 import { WhatsAppContextualTrigger } from "@/components/conversion/WhatsAppContextualTrigger";
+import { SocialLinks } from "@/components/layout/SocialLinks";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -50,6 +51,7 @@ export function Footer() {
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-[#E4E4E7] pt-6 text-xs text-[#71717A] sm:flex-row">
           <p>© {currentYear} M3D Multidev. Todos os direitos reservados.</p>
           <div className="flex items-center gap-4">
+            <SocialLinks />
             <a href="#portfolio" className="hover:text-[#131316]">
               Portfólio
             </a>

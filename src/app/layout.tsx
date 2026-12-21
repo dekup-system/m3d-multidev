@@ -97,6 +97,7 @@ const siteSchema = {
         "Inteligência Artificial Local e em Nuvem",
       ],
       sameAs: [
+        "https://www.youtube.com/@m3dmultidev",
         "https://www.dekup.com.br",
         "https://www.nexiacore.com.br",
         "https://www.kitefy.com.br",

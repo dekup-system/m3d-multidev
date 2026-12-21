@@ -6,6 +6,7 @@ import { RotateCw, ChevronUp, Box } from "lucide-react";
 import { CircuitBackground } from "./CircuitBackground";
 import { BrandTypingTerminal, type SectionId } from "./BrandTypingTerminal";
 import { CenterSectionPanel } from "./CenterSectionPanel";
+import { SocialLinks } from "@/components/layout/SocialLinks";
 
 const DynamicReflectiveCubeScene = dynamic(
   () => import("./ReflectiveCubeScene"),
@@ -109,6 +110,7 @@ export function Static3DExperience() {
             <ChevronUp className="h-3.5 w-3.5 text-[#008CDD] group-hover:text-white" />
           </button>
         )}
+        <SocialLinks className="mt-2" />
       </footer>
     </div>
   );
